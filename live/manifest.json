@@ -1,9 +1,9 @@
 {
   "type": "TRUETRADE_GITHUB_MIRROR_V4",
   "source": "TheTrueTrade via Cloudflare Worker V4",
-  "mirror_generated_at": "2026-12-26T23:55:55Z",
-  "source_generated_at": "2026-12-26T23:48:00.785Z",
-  "target_15m_closed_time": 1798327800,
+  "mirror_generated_at": "2026-12-27T11:37:59Z",
+  "source_generated_at": "2026-12-27T11:33:00.293Z",
+  "target_15m_closed_time": 1798370100,
   "market_count": 71,
   "observed_count": 71,
   "ready_count": 71,
